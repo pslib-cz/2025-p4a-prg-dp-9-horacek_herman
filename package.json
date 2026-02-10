@@ -1,0 +1,26 @@
+{
+  "name": "smart-thermostat-template-method",
+  "version": "1.0.0",
+  "description": "Systém chytrého domácího termostatu implementující Template Method návrhový vzor",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "template-method",
+    "design-patterns",
+    "typescript",
+    "thermostat",
+    "smart-home"
+  ],
+  "author": "Pavel Horáček",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
